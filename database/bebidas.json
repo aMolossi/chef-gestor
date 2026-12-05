@@ -1,0 +1,113 @@
+[
+  [
+    "COCA-LATA",
+    "Coca-Cola Original lata 350 ml",
+    409,
+    "Média de referências Atacadão (6 un. ou mais): R$ 4,29 e R$ 3,89",
+    "https://www.atacadao.com.br/coca-cola",
+    "https://www.atacadao.com.br/loja/realengo?category-2=refrigerantes&facets=productClusterIds%2Ccategory-2&productClusterIds=312&sort=score_desc"
+  ],
+  [
+    "COCA-ZERO-LATA",
+    "Coca-Cola Zero lata 350 ml",
+    409,
+    "Média de referências Atacadão (6 un. ou mais): R$ 4,29 e R$ 3,89",
+    "https://www.atacadao.com.br/coca-cola",
+    "https://www.atacadao.com.br/loja/realengo?category-2=refrigerantes&facets=productClusterIds%2Ccategory-2&productClusterIds=312&sort=score_desc"
+  ],
+  [
+    "SPRITE-LATA",
+    "Sprite Original lata 350 ml",
+    369,
+    "Referência única Atacadão, a partir de 6 unidades",
+    "https://www.atacadao.com.br/sprite"
+  ],
+  [
+    "SPRITE-ZERO-LATA",
+    "Sprite Zero lata 350 ml",
+    344,
+    "Média de referências R$ 3,69 (6 un.) e R$ 3,19 (pack 6)",
+    "https://www.atacadao.com.br/sprite",
+    "https://sulmantiqueira.com/folheto-atacado/"
+  ],
+  [
+    "FANTA-LATA",
+    "Fanta Laranja lata 350 ml",
+    319,
+    "Referência única Atacadão, unidade",
+    "https://www.atacadao.com.br/refrigerante-fanta-laranja-7703-4633/p"
+  ],
+  [
+    "COCA-500",
+    "Coca-Cola Original 500 ml",
+    399,
+    "Referência única Bom Dia Supermercado, oferta online, unidade",
+    "https://www.bomdiasupermercado.net.br/p/refrigerante-coca-cola-garrafa-500ml"
+  ],
+  [
+    "COCA-ZERO-500",
+    "Coca-Cola Zero 500 ml",
+    429,
+    "Referência varejista Leve Mais, Jaboatão dos Guararapes/PE, 15/11/2026, unidade 500 ml",
+    "https://www.supermercadolevemais.com.br/loja/produto/m/refri-zero-coca-cola-500ml-pet-22951"
+  ],
+  [
+    "COCA-2L",
+    "Coca-Cola Original 2 L",
+    1234,
+    "Média de referências Atacadão R$ 12,29 e R$ 12,39, a partir de 6 unidades",
+    "https://www.atacadao.com.br/sucos-e-refrescos?category-1=bebidas&category-2=refrigerantes&category-3=refrigerante-cola&facets=category-1%2Ccategory-2%2Ccategory-3&sort=score_desc",
+    "https://www.atacadao.com.br/bebidas/aguas/agua-com-gas?category-1=bebidas&category-2=refrigerantes&facets=category-1%2Ccategory-2&sort=score_desc"
+  ],
+  [
+    "COCA-ZERO-2L",
+    "Coca-Cola Zero 2 L",
+    1239,
+    "Referência única Atacadão, a partir de 6 unidades",
+    "https://www.atacadao.com.br/bebidas/aguas/agua-com-gas?category-1=bebidas&category-2=refrigerantes&facets=category-1%2Ccategory-2&sort=score_desc"
+  ],
+  [
+    "SPRITE-2L",
+    "Sprite Original 2 L",
+    959,
+    "Referência única Atacadão, a partir de 6 unidades",
+    "https://www.atacadao.com.br/sprite"
+  ],
+  [
+    "SPRITE-ZERO-2L",
+    "Sprite Zero 2 L",
+    854,
+    "Média de referências R$ 9,59 (6 un.) e R$ 7,49 (pack 6)",
+    "https://www.atacadao.com.br/sprite",
+    "https://sulmantiqueira.com/folheto-atacado/"
+  ],
+  [
+    "GUARANA-2L",
+    "Guaraná Antarctica Original 2 L",
+    1009,
+    "Referência única Atacadão, a partir de 6 unidades",
+    "https://www.atacadao.com.br/destilados?category-1=bebidas&category-2=refrigerantes&facets=category-1%2Ccategory-2&page=0&sort=score_desc"
+  ],
+  [
+    "ORIGINAL-LATA",
+    "Original lata 350 ml",
+    419,
+    "Referência única Atacadão, unidade",
+    "https://www.atacadao.com.br/cerveja-original-lata-com-350ml-65159-12864/p"
+  ],
+  [
+    "HEINEKEN-LATA",
+    "Heineken lata 350 ml",
+    479,
+    "Referência única Atacadão, unidade",
+    "https://www.atacadao.com.br/bebidas/cervejas"
+  ],
+  [
+    "SPATEN-LATA",
+    "Spaten lata 350 ml",
+    439,
+    "Média de referências R$ 3,79 (pack 12) e R$ 4,99 (6 un.)",
+    "https://sulmantiqueira.com/folheto-atacado/",
+    "https://www.tendaatacado.com.br/produto/cerveja-puro-malte-munich-helles-spaten-lata-350ml"
+  ]
+]

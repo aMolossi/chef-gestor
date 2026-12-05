@@ -1,0 +1,1 @@
+<dialog class="small-dialog" id="help-dialog" aria-labelledby="help-title"><div class="dialog-heading"><h2 id="help-title">Entenda este campo</h2><button type="button" class="close-dialog" data-close-dialog aria-label="Fechar explicação">×</button></div><p id="help-text"></p><button type="button" class="primary" data-close-dialog>Entendi</button></dialog>

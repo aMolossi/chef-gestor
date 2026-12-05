@@ -1,0 +1,4 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^api/(.*)$ index.php?r=api/$1 [QSA,L]
+</IfModule>

@@ -1,0 +1,1 @@
+UPDATE produtos SET custo_centavos=429,preco_centavos=613,referencia_custo='Referência varejista Leve Mais, Jaboatão dos Guararapes/PE, 15/11/2026, unidade 500 ml' WHERE sku='COCA-ZERO-500' AND custo_centavos=669 AND preco_centavos=956;

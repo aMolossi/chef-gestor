@@ -1,0 +1,8 @@
+/config/local.php
+.env
+.env.*
+*.log
+*.pem
+*.key
+/uploads/
+/tests/artifacts/

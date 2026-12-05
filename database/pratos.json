@@ -1,0 +1,16 @@
+[
+ {"nome":"Filé de frango grelhado","composicao":"Arroz, feijão, farofa de banana, banana-da-terra frita e salada de alface e cenoura."},
+ {"nome":"Bife bovino","composicao":"Arroz, feijão, macarrão alho e óleo, couve refogada, batata frita e salada de alface e tomate."},
+ {"nome":"Carne de panela","composicao":"Arroz, feijão, batata inglesa, couve refogada, legumes e salada de alface e repolho ralado."},
+ {"nome":"Coxa e sobrecoxa assadas","composicao":"Arroz, feijão, purê de batata, farofa de bacon e salada de alface e tomate."},
+ {"nome":"Parmegiana de frango","composicao":"Arroz, feijão, batata frita e salada de alface e cenoura."},
+ {"nome":"Parmegiana de carne","composicao":"Arroz, feijão, macarrão ao molho vermelho e salada de alface e tomate."},
+ {"nome":"Carne assada","composicao":"Arroz, feijão, batata assada, farofa de banana e salada de alface e repolho ralado."},
+ {"nome":"Linguiça toscana assada","composicao":"Arroz, feijão, macarrão alho e óleo, mandioca, farofa e salada de alface e tomate."},
+ {"nome":"Feijoada","composicao":"Arroz, feijoada, couve refogada, farofa e laranja."},
+ {"nome":"Frango empanado","composicao":"Arroz, feijão, macarrão ao molho branco, batata-doce cozida e salada de alface e cenoura."},
+ {"nome":"Bife a cavalo","composicao":"Arroz, feijão, ovo frito, batata frita e salada de alface e tomate."},
+ {"nome":"Almôndegas ao molho","composicao":"Arroz, feijão, macarrão ao molho vermelho, legumes e salada de alface e repolho ralado."},
+ {"nome":"Frango cozido com quiabo","composicao":"Arroz, feijão, quiabo, farofa de bacon e salada de alface e tomate."},
+ {"nome":"Carne assada com lasanha","composicao":"Arroz, feijão, lasanha, ovo cozido e salada de alface e cenoura."}
+]

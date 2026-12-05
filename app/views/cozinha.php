@@ -1,0 +1,9 @@
+<div class="page-heading"><div><p class="eyebrow">PREPARO & EXPEDIÇÃO</p><h1>Cozinha em movimento.</h1><p>Pedidos aceitos, na ordem de entrada.</p></div></div>
+<?php $sizes=[]; foreach ($kitchen as $entry) { if ($entry['estado']!=='em_producao') continue; foreach ($entry['itens'] as $line) { if ($line['categoria']==='marmita') $sizes[$line['rotulo']]=($sizes[$line['rotulo']]??0)+$line['quantidade']; } } ?>
+<p class="kitchen-totals"><?php foreach ($sizes as $name=>$quantity): ?><span><?= e($name) ?> <strong><?= $quantity ?></strong></span><?php endforeach; ?></p>
+<div class="catalog-grid"><?php foreach ($kitchen as $entry): ?><article class="queue-panel action-panel"><span class="status <?= e($entry['estado']) ?>"><?= e(ESTADOS[$entry['estado']]) ?></span><h2>Pedido #<?= $entry['id'] ?></h2><p><?= e($entry['cliente_nome']) ?></p>
+<?php $mealGroups=[];foreach($entry['itens'] as $line)if($line['categoria']==='marmita'&&$line['grupo'])$mealGroups[$line['grupo']]=$line['rotulo']; ?>
+<?php foreach ($entry['itens'] as $line): ?><div class="kitchen-item"><p><?= (int)$line['quantidade'] ?> × <?= e($line['rotulo']) ?></p><?php if($line['categoria']==='adicional'&&isset($mealGroups[$line['grupo']])): ?><p class="subtle">Adicional de <?= e($mealGroups[$line['grupo']]) ?></p><?php endif; ?><?php if($line['composicao']): ?><p class="subtle"><?= e($line['composicao']) ?></p><?php endif; ?><?php if($line['personalizacao']): ?><p class="customization-note"><b>Alteração:</b> <?= e($line['personalizacao']) ?></p><?php endif; ?></div><?php endforeach; ?>
+<?php if ($entry['observacao']): ?><p class="stock-warning"><?= e($entry['observacao']) ?></p><?php endif; ?>
+<a class="secondary" href="<?= e(url('pedido',['id'=>$entry['id']])) ?>">Abrir pedido e avançar</a></article><?php endforeach; ?></div>
+<?php if (!$kitchen): ?><div class="empty-state"><h2>A cozinha está em dia.</h2><p>Os pedidos aparecem aqui depois do aceite.</p></div><?php endif; ?>

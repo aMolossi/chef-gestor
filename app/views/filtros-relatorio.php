@@ -1,0 +1,9 @@
+<form class="filters report-filters" method="get">
+<input type="hidden" name="r" value="<?= e($route) ?>">
+<div><label for="periodo">Período</label><select id="periodo" name="periodo"><?php foreach (['dia'=>'Dia','sete'=>'Últimos 7 dias','semana'=>'Semana','mes'=>'Mês','trimestre'=>'Trimestre','semestre'=>'Semestre','ano'=>'Ano','personalizado'=>'Personalizado'] as $key=>$label): ?><option value="<?= $key ?>" <?= input_string($_GET,'periodo','dia')===$key?'selected':'' ?>><?= e($label) ?></option><?php endforeach; ?></select></div>
+<div><label for="referencia">Data de referência</label><input type="date" id="referencia" name="referencia" value="<?= e($reference) ?>" required></div>
+<div><label for="inicio">Início personalizado</label><input type="date" id="inicio" name="inicio" value="<?= e($from) ?>"></div>
+<div><label for="fim">Fim personalizado</label><input type="date" id="fim" name="fim" value="<?= e($to) ?>"></div>
+<div><label for="tamanho">Tamanho</label><select id="tamanho" name="tamanho"><option value="">Todos</option><?php foreach(['P','M','G'] as $item): ?><option <?= $size===$item?'selected':'' ?>><?= $item ?></option><?php endforeach; ?></select></div>
+<div><label for="produto">Bebida ou adicional</label><select id="produto" name="produto"><option value="0">Todos</option><?php foreach ($extras as $item): ?><option value="<?= $item['id'] ?>" <?= $extra===$item['id']?'selected':'' ?>><?= e($item['nome']) ?></option><?php endforeach; ?></select></div>
+<fieldset class="payment-options"><legend>Meios de pagamento · sem seleção = todos</legend><?php foreach(PAYMENT_METHODS as $method): ?><label class="check-option"><input type="checkbox" name="meios[]" value="<?= e($method) ?>" <?= in_array($method,$methods,true)?'checked':'' ?>><?= e($method==='cartão'?'Cartão antigo · sem modalidade':ucfirst($method)) ?></label><?php endforeach; ?></fieldset><button class="secondary">Aplicar filtros</button></form>

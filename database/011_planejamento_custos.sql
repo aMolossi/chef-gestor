@@ -1,0 +1,11 @@
+CREATE TABLE custos_planejados (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ nome VARCHAR(100) NOT NULL UNIQUE,
+ natureza ENUM('fixo','variavel') NOT NULL,
+ ciclo ENUM('mes','ano','dia_operacao','percentual') NOT NULL,
+ valor_centavos INT UNSIGNED NOT NULL DEFAULT 0,
+ aliquota_bp INT UNSIGNED NOT NULL DEFAULT 0,
+ fonte VARCHAR(500) NOT NULL DEFAULT '',
+ ativo BOOLEAN NOT NULL DEFAULT 1,
+ versao INT UNSIGNED NOT NULL DEFAULT 1
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
